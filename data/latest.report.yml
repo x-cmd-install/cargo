@@ -2,102 +2,102 @@ about:
   description: "The Rust package manager"
   license: Apache-2.0
   homepage: https://doc.rust-lang.org/cargo
-  head: bacfe73
+  head: bc60185
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:49:28Z
+  collectedAt: 2026-12-02T22:47:52Z
 timeline:
   created: 2014-03-04
-  lastCommit: 2026-11-30
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 15837
-  watcher: 205
-  fork: 3300
+  star: 15852
+  watcher: 207
+  fork: 3308
   release: 0
-  contributor: 1208
-  pullRequest: 9151
-  issue: 8402
+  contributor: 1209
+  pullRequest: 9158
+  issue: 8407
 language:
-  Rust: 10748385
+  Rust: 10753657
   Roff: 393429
   JavaScript: 24378
   Shell: 14175
   Python: 3598
   Dockerfile: 1630
   RenderScript: 68
-totalBytes: 11185663
+totalBytes: 11190935
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 89
-    openPR: 18
-    closedIssue: 15
+    mergedPR: 92
+    openPR: 17
+    closedIssue: 18
     openIssue: 30
-    commit: 364
+    commit: 381
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
-    mergedPR: 149
+    mergedPR: 156
     openPR: 27
-    closedIssue: 28
+    closedIssue: 32
     openIssue: 59
-    commit: 595
+    commit: 612
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
-    mergedPR: 202
+    mergedPR: 204
     openPR: 38
-    closedIssue: 49
+    closedIssue: 51
     openIssue: 80
-    commit: 809
+    commit: 826
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
-    mergedPR: 410
-    openPR: 54
-    closedIssue: 97
-    openIssue: 132
-    commit: 1451
+    mergedPR: 417
+    openPR: 53
+    closedIssue: 101
+    openIssue: 130
+    commit: 1468
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
-    mergedPR: 781
+    mergedPR: 787
     openPR: 80
-    closedIssue: 215
+    closedIssue: 219
     openIssue: 243
-    commit: 2677
+    commit: 2694
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
-    mergedPR: 1443
+    mergedPR: 1448
     openPR: 96
-    closedIssue: 552
-    openIssue: 475
-    commit: 4855
+    closedIssue: 557
+    openIssue: 474
+    commit: 4856
 total:
   release: 0
-  mergedPR: 7671
+  mergedPR: 7678
   openPR: 104
-  closedIssue: 6777
+  closedIssue: 6782
   openIssue: 1625
-  commit: 24026
+  commit: 24043
 ---
 path: /home/runner/.x-repo/github.com/rust-lang/cargo
-collectedAt: 2026-12-01T16:49:44Z
+collectedAt: 2026-12-02T22:48:06Z
 loc:
   Rust:
-    code: 298287
-    comments: 11167
-    blanks: 25524
+    code: 298562
+    comments: 11155
+    blanks: 25543
     files: 1390
   Svg:
-    code: 15393
+    code: 15391
     comments: 0
     blanks: 1145
     files: 390
@@ -153,8 +153,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 24428
-    blanks: 6925
+    comments: 24426
+    blanks: 6924
     files: 206
   Text:
     code: 0
@@ -162,9 +162,9 @@ loc:
     blanks: 348
     files: 18
 total:
-  code: 329857
-  comments: 50345
-  blanks: 38331
+  code: 330130
+  comments: 50325
+  blanks: 38346
   files: 2712
 ---
 date: "2026-11-09"
