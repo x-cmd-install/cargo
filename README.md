@@ -14,11 +14,11 @@ x install cargo
 
 ## Code insight
 
-Total: **327,386** lines of code across **2474** files in the top 5 languages.
+Total: **327,370** lines of code across **2474** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 298,562 | 11,155 | 25,543 | 1390 |
+| Rust | 298,546 | 11,142 | 25,542 | 1390 |
 | Svg | 15,391 | 0 | 1,145 | 390 |
 | Toml | 6,829 | 354 | 1,464 | 672 |
 | Json | 5,442 | 0 | 0 | 21 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,852 · **Forks**: 3,308 · **Open issues**: 8,407 · **Contributors**: 1,209
+- **Stars**: 15,860 · **Forks**: 3,301 · **Open issues**: 8,407 · **Contributors**: 1,209
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7678 · **Open PRs**: 104 · **Closed issues**: 6782 · **Open issues**: 1625 · **Commits**: 24043
+- **Releases**: 0 · **Merged PRs**: 7680 · **Open PRs**: 103 · **Closed issues**: 6783 · **Open issues**: 1624 · **Commits**: 24047
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 92 | 17 | 18 | 30 | 381 |
-| last60d | 2026-10-03 | 0 | 156 | 27 | 32 | 59 | 612 |
-| 90d | 2026-09-03 | 0 | 204 | 38 | 51 | 80 | 826 |
-| last180d | 2026-06-05 | 0 | 417 | 53 | 101 | 130 | 1468 |
-| 360d | 2025-12-07 | 0 | 787 | 80 | 219 | 243 | 2694 |
-| last720d | 2024-12-12 | 0 | 1448 | 96 | 557 | 474 | 4856 |
+| 30d | 2026-11-04 | 0 | 90 | 16 | 17 | 27 | 385 |
+| last60d | 2026-10-05 | 0 | 156 | 26 | 32 | 59 | 616 |
+| 90d | 2026-09-05 | 0 | 205 | 36 | 51 | 75 | 830 |
+| last180d | 2026-06-07 | 0 | 416 | 52 | 101 | 129 | 1472 |
+| 360d | 2025-12-09 | 0 | 785 | 79 | 219 | 242 | 2698 |
+| last720d | 2024-12-14 | 0 | 1448 | 95 | 557 | 472 | 4834 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cargo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:48:26Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:24:21Z._
