@@ -14,13 +14,13 @@ x install cargo
 
 ## Code insight
 
-Total: **327,373** lines of code across **2474** files in the top 5 languages.
+Total: **327,428** lines of code across **2474** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 298,549 | 11,142 | 25,543 | 1390 |
+| Rust | 298,601 | 11,146 | 25,556 | 1390 |
 | Svg | 15,391 | 0 | 1,145 | 390 |
-| Toml | 6,829 | 354 | 1,464 | 672 |
+| Toml | 6,832 | 355 | 1,464 | 672 |
 | Json | 5,442 | 0 | 0 | 21 |
 | JavaScript | 650 | 68 | 70 | 1 |
 
@@ -42,22 +42,37 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,867 · **Forks**: 3,304 · **Open issues**: 8,415 · **Contributors**: 1,209
+- **Stars**: 15,870 · **Forks**: 3,305 · **Open issues**: 8,419 · **Contributors**: 1,210
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7681 · **Open PRs**: 107 · **Closed issues**: 6783 · **Open issues**: 1632 · **Commits**: 24051
+- **Releases**: 0 · **Merged PRs**: 7684 · **Open PRs**: 105 · **Closed issues**: 6783 · **Open issues**: 1636 · **Commits**: 24058
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 87 | 20 | 15 | 35 | 389 |
-| last60d | 2026-10-06 | 0 | 156 | 30 | 30 | 67 | 620 |
-| 90d | 2026-09-06 | 0 | 205 | 39 | 51 | 82 | 834 |
-| last180d | 2026-06-08 | 0 | 417 | 55 | 101 | 137 | 1476 |
-| 360d | 2025-12-10 | 0 | 785 | 83 | 217 | 249 | 2702 |
-| last720d | 2024-12-15 | 0 | 1446 | 99 | 555 | 479 | 4836 |
+| 30d | 2026-11-06 | 0 | 89 | 18 | 13 | 38 | 291 |
+| last60d | 2026-10-07 | 0 | 153 | 28 | 29 | 68 | 579 |
+| 90d | 2026-09-07 | 0 | 207 | 37 | 50 | 84 | 823 |
+| last180d | 2026-06-09 | 0 | 419 | 52 | 100 | 141 | 1445 |
+| 360d | 2025-12-11 | 0 | 782 | 81 | 216 | 253 | 2626 |
+| last720d | 2024-12-16 | 0 | 1448 | 97 | 555 | 481 | 4839 |
+
+## Distribution status
+
+Reported by **96** distros on [repology.org](https://repology.org/project/cargo). **4** are ✅ on the latest upstream release, **59** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.100.0` | ⚠️ outdated |
+| Debian 14 | `0.100.0` | ⚠️ outdated |
+| Debian 13 | `0.86.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.91.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.70.1` | ⚠️ outdated |
+| Fedora rawhide | `0.100.0` | ⚠️ outdated |
+| Nix unstable | `1.99.1` | incorrect |
+| Void | `1.99.0` | incorrect |
 
 ## Improve this data
 
@@ -68,4 +83,4 @@ Install metadata for cargo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:23:57Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:28:49Z._
