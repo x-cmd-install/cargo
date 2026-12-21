@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,945 · **Forks**: 3,311 · **Open issues**: 8,454 · **Contributors**: 1,217
+- **Stars**: 15,952 · **Forks**: 3,313 · **Open issues**: 8,454 · **Contributors**: 1,217
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7732 · **Open PRs**: 103 · **Closed issues**: 6802 · **Open issues**: 1652 · **Commits**: 24258
+- **Releases**: 0 · **Merged PRs**: 7732 · **Open PRs**: 102 · **Closed issues**: 6802 · **Open issues**: 1652 · **Commits**: 24258
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 75 | 19 | 22 | 46 | 232 |
-| last60d | 2026-10-21 | 0 | 172 | 28 | 38 | 76 | 656 |
-| 90d | 2026-09-21 | 0 | 231 | 35 | 55 | 96 | 905 |
-| last180d | 2026-06-23 | 0 | 440 | 49 | 110 | 153 | 1584 |
-| 360d | 2025-12-25 | 0 | 802 | 78 | 225 | 265 | 2736 |
-| last720d | 2024-12-30 | 0 | 1473 | 95 | 561 | 491 | 4965 |
+| 30d | 2026-11-21 | 0 | 72 | 18 | 22 | 46 | 232 |
+| last60d | 2026-10-22 | 0 | 169 | 28 | 38 | 75 | 656 |
+| 90d | 2026-09-22 | 0 | 230 | 35 | 54 | 96 | 905 |
+| last180d | 2026-06-24 | 0 | 438 | 48 | 110 | 153 | 1584 |
+| 360d | 2025-12-26 | 0 | 799 | 77 | 225 | 263 | 2736 |
+| last720d | 2024-12-31 | 0 | 1472 | 94 | 561 | 491 | 4962 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cargo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:06:31Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:35:31Z._
