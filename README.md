@@ -42,22 +42,37 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,990 · **Forks**: 3,274 · **Open issues**: 8,455 · **Contributors**: 1,218
+- **Stars**: 15,994 · **Forks**: 3,274 · **Open issues**: 8,459 · **Contributors**: 1,218
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7735 · **Open PRs**: 104 · **Closed issues**: 6803 · **Open issues**: 1652 · **Commits**: 24263
+- **Releases**: 0 · **Merged PRs**: 7737 · **Open PRs**: 103 · **Closed issues**: 6803 · **Open issues**: 1656 · **Commits**: 24269
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 72 | 22 | 22 | 46 | 237 |
-| last60d | 2026-10-24 | 0 | 163 | 31 | 38 | 72 | 661 |
-| 90d | 2026-09-24 | 0 | 228 | 39 | 52 | 95 | 910 |
-| last180d | 2026-06-26 | 0 | 439 | 52 | 109 | 152 | 1589 |
-| 360d | 2025-12-28 | 0 | 800 | 81 | 223 | 264 | 2741 |
-| last720d | 2025-01-02 | 0 | 1467 | 98 | 557 | 491 | 4944 |
+| 30d | 2026-11-24 | 0 | 74 | 21 | 22 | 46 | 243 |
+| last60d | 2026-10-25 | 0 | 164 | 31 | 38 | 76 | 667 |
+| 90d | 2026-09-25 | 0 | 229 | 39 | 52 | 98 | 916 |
+| last180d | 2026-06-27 | 0 | 441 | 52 | 109 | 155 | 1595 |
+| 360d | 2025-12-29 | 0 | 800 | 81 | 222 | 268 | 2747 |
+| last720d | 2025-01-03 | 0 | 1468 | 98 | 555 | 495 | 4940 |
+
+## Distribution status
+
+Reported by **95** distros on [repology.org](https://repology.org/project/cargo). **6** are ✅ on the latest upstream release, **56** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.100.0` | ⚠️ outdated |
+| Debian 14 | `0.100.0` | ⚠️ outdated |
+| Debian 13 | `0.86.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.91.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.70.1` | ⚠️ outdated |
+| Fedora rawhide | `0.101.0` | ✅ latest |
+| Nix unstable | `1.99.1` | incorrect |
+| Void | `1.99.0` | incorrect |
 
 ## Improve this data
 
@@ -68,4 +83,4 @@ Install metadata for cargo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:02:56Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:53:19Z._
