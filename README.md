@@ -14,11 +14,11 @@ x install cargo
 
 ## Code insight
 
-Total: **332,905** lines of code across **2483** files in the top 5 languages.
+Total: **332,962** lines of code across **2483** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 303,889 | 11,237 | 26,739 | 1396 |
+| Rust | 303,946 | 11,236 | 26,741 | 1396 |
 | Svg | 15,526 | 0 | 1,154 | 393 |
 | Toml | 6,836 | 355 | 1,464 | 672 |
 | Json | 5,492 | 0 | 0 | 21 |
@@ -42,37 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,994 · **Forks**: 3,274 · **Open issues**: 8,459 · **Contributors**: 1,218
+- **Stars**: 15,996 · **Forks**: 3,275 · **Open issues**: 8,461 · **Contributors**: 1,218
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7737 · **Open PRs**: 103 · **Closed issues**: 6803 · **Open issues**: 1656 · **Commits**: 24269
+- **Releases**: 0 · **Merged PRs**: 7738 · **Open PRs**: 103 · **Closed issues**: 6804 · **Open issues**: 1657 · **Commits**: 24277
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 74 | 21 | 22 | 46 | 243 |
-| last60d | 2026-10-25 | 0 | 164 | 31 | 38 | 76 | 667 |
-| 90d | 2026-09-25 | 0 | 229 | 39 | 52 | 98 | 916 |
-| last180d | 2026-06-27 | 0 | 441 | 52 | 109 | 155 | 1595 |
-| 360d | 2025-12-29 | 0 | 800 | 81 | 222 | 268 | 2747 |
-| last720d | 2025-01-03 | 0 | 1468 | 98 | 555 | 495 | 4940 |
-
-## Distribution status
-
-Reported by **95** distros on [repology.org](https://repology.org/project/cargo). **6** are ✅ on the latest upstream release, **56** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.100.0` | ⚠️ outdated |
-| Debian 14 | `0.100.0` | ⚠️ outdated |
-| Debian 13 | `0.86.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.91.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.70.1` | ⚠️ outdated |
-| Fedora rawhide | `0.101.0` | ✅ latest |
-| Nix unstable | `1.99.1` | incorrect |
-| Void | `1.99.0` | incorrect |
+| 30d | 2026-11-25 | 0 | 69 | 19 | 23 | 45 | 250 |
+| last60d | 2026-10-26 | 0 | 162 | 32 | 39 | 75 | 674 |
+| 90d | 2026-09-26 | 0 | 229 | 39 | 52 | 98 | 924 |
+| last180d | 2026-06-28 | 0 | 442 | 51 | 109 | 156 | 1603 |
+| 360d | 2025-12-30 | 0 | 800 | 81 | 221 | 268 | 2755 |
+| last720d | 2025-01-04 | 0 | 1465 | 98 | 556 | 495 | 4946 |
 
 ## Improve this data
 
@@ -83,4 +68,4 @@ Install metadata for cargo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:53:19Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:15:23Z._
