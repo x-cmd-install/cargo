@@ -1,3 +1,15 @@
+- repo: nix_stable_25_11
+  srcname: cargo-3ds
+  visiblename: cargo
+  version: 3ds-0.1.5
+  origversion: null
+  status: untrusted
+  summary: Cargo command to work with Nintendo 3DS project binaries
+  maintainers:
+    - l1npengtul@l1npengtul.lol
+  licenses:
+    - MIT
+    - Apache-2.0
 - repo: chimera
   subrepo: main
   srcname: cargo
@@ -64,6 +76,18 @@
   summary: Bootstrap binaries of Rust package manager (documentation)
   licenses:
     - MIT OR Apache-2.0
+- repo: nix_stable_25_05
+  srcname: cargo-3ds
+  visiblename: cargo
+  version: 3ds-0.1.4
+  origversion: null
+  status: untrusted
+  summary: Cargo command to work with Nintendo 3DS project binaries
+  maintainers:
+    - l1npengtul@l1npengtul.lol
+  licenses:
+    - MIT
+    - Apache-2.0
 - repo: nix_stable_26_11
   srcname: cargo
   visiblename: cargo
@@ -105,90 +129,13 @@
     - gottox@voidlinux.org
   licenses:
     - Apache-2.0 OR MIT
-- repo: nix_stable_25_05
-  srcname: cargo-3ds
-  visiblename: cargo
-  version: 3ds-0.1.4
-  origversion: null
-  status: untrusted
-  summary: Cargo command to work with Nintendo 3DS project binaries
-  maintainers:
-    - l1npengtul@l1npengtul.lol
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: cargo-3ds
-  visiblename: cargo
-  version: 3ds-0.1.5
-  origversion: null
-  status: untrusted
-  summary: Cargo command to work with Nintendo 3DS project binaries
-  maintainers:
-    - l1npengtul@l1npengtul.lol
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-cargo
-  binnames:
-    - librust-cargo-dev
-  visiblename: rust-cargo
-  version: 0.100.0
-  origversion: 0.100.0-3
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: nix_stable_25_05
+- repo: crates_io
   srcname: cargo
   visiblename: cargo
-  version: 1.86.0
+  version: 0.102.0
   origversion: null
-  status: incorrect
-  summary: Downloads your Rust project's dependencies and builds your project
-  maintainers:
-    - joerg@thalheim.io
-    - nixos@winter.cafe
-    - zowoq@github
-    - 43ngvg@masqt.com
-  licenses:
-    - MIT
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: cargo
-  visiblename: cargo
-  version: 1.91.1
-  origversion: null
-  status: incorrect
-  summary: Downloads your Rust project's dependencies and builds your project
-  maintainers:
-    - joerg@thalheim.io
-    - nixos@winter.cafe
-  licenses:
-    - MIT
-    - Apache-2.0
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: rust-cargo
-  binnames:
-    - librust-cargo-dev
-  visiblename: rust-cargo
-  version: 0.66.0
-  origversion: 0.66.0-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - infinity0@debian.org
-  categories:
-    - misc
+  status: newest
+  summary: Cargo, a package manager for Rust.
   vulnerable: true
 - repo: raspbian_stable
   subrepo: main
@@ -205,6 +152,47 @@
   categories:
     - misc
   vulnerable: true
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
+  srcname: rust-cargo
+  binnames:
+    - librust-cargo-dev
+  visiblename: rust-cargo
+  version: 0.86.0
+  origversion: 0.86.0-2+apertis0
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - infinity0@debian.org
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: rust-cargo
+  binnames:
+    - librust-cargo-dev
+  visiblename: rust-cargo
+  version: 0.66.0
+  origversion: 0.66.0-1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - infinity0@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: aosc
+  srcname: lang-rust/cargo
+  binname: cargo
+  visiblename: cargo
+  version: "0"
+  origversion: 1:0
+  status: outdated
+  summary: Transitional package for Rust
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - devel
+  vulnerable: true
 - repo: raspbian_stable
   subrepo: main
   srcname: cargo
@@ -224,55 +212,6 @@
     - vasudev@copyninja.info
   categories:
     - rust
-  vulnerable: true
-- repo: raspbian_testing
-  subrepo: main
-  srcname: rust-cargo
-  binnames:
-    - librust-cargo-dev
-  visiblename: rust-cargo
-  version: 0.100.0
-  origversion: 0.100.0-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: raspbian_testing
-  subrepo: main
-  srcname: cargo
-  binnames:
-    - cargo
-    - cargo-doc
-  visiblename: cargo
-  version: 0.70.1
-  origversion: 0.70.1+ds1-2
-  status: legacy
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - debian@fabian.gruenbichler.email
-    - gus@debian.org
-    - infinity0@debian.org
-    - lucab@debian.org
-    - vasudev@copyninja.info
-  categories:
-    - rust
-  vulnerable: true
-- repo: aosc
-  srcname: lang-rust/cargo
-  binname: cargo
-  visiblename: cargo
-  version: "0"
-  origversion: 1:0
-  status: outdated
-  summary: Transitional package for Rust
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - devel
   vulnerable: true
 - repo: apertis_v2023
   subrepo: v2023/development
@@ -364,45 +303,21 @@
     - pkg-rust-maintainers@alioth-lists.debian.net
     - infinity0@debian.org
   vulnerable: true
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
-  srcname: rust-cargo
-  binnames:
-    - librust-cargo-dev
-  visiblename: rust-cargo
-  version: 0.86.0
-  origversion: 0.86.0-2+apertis0
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - infinity0@debian.org
-  vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: cargo
-  binnames:
-    - cargo
-    - cargo-doc
-  visiblename: cargo
-  version: 0.47.0
-  origversion: 0.47.0-3
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - gus@debian.org
-    - infinity0@debian.org
-    - lucab@debian.org
-    - vasudev@copyninja.info
-  categories:
-    - rust
-  vulnerable: true
-- repo: crates_io
+- repo: nix_stable_25_05
   srcname: cargo
   visiblename: cargo
-  version: 0.102.0
+  version: 1.86.0
   origversion: null
-  status: newest
-  summary: Cargo, a package manager for Rust.
+  status: incorrect
+  summary: Downloads your Rust project's dependencies and builds your project
+  maintainers:
+    - joerg@thalheim.io
+    - nixos@winter.cafe
+    - zowoq@github
+    - 43ngvg@masqt.com
+  licenses:
+    - MIT
+    - Apache-2.0
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
@@ -429,6 +344,25 @@
   visiblename: cargo
   version: 0.47.0
   origversion: 0.47.0-3
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - gus@debian.org
+    - infinity0@debian.org
+    - lucab@debian.org
+    - vasudev@copyninja.info
+  categories:
+    - rust
+  vulnerable: true
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: cargo
+  binnames:
+    - cargo
+    - cargo-doc
+  visiblename: cargo
+  version: 0.66.0
+  origversion: 0.66.0+ds1-1
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -454,25 +388,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: cargo
-  binnames:
-    - cargo
-    - cargo-doc
-  visiblename: cargo
-  version: 0.66.0
-  origversion: 0.66.0+ds1-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - gus@debian.org
-    - infinity0@debian.org
-    - lucab@debian.org
-    - vasudev@copyninja.info
-  categories:
-    - rust
-  vulnerable: true
 - repo: debian_13
   subrepo: trixie/main
   srcname: rust-cargo
@@ -495,7 +410,7 @@
     - librust-cargo-dev
   visiblename: rust-cargo
   version: 0.100.0
-  origversion: 0.100.0-1
+  origversion: 0.100.0-3
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -516,21 +431,6 @@
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - debian@fabian.gruenbichler.email
-    - infinity0@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: rust-cargo
-  binnames:
-    - librust-cargo-dev
-  visiblename: rust-cargo
-  version: 0.86.0
-  origversion: 0.86.0-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
     - infinity0@debian.org
   categories:
     - misc
@@ -615,6 +515,41 @@
   status: legacy
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
+    - infinity0@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: cargo
+  binnames:
+    - cargo
+    - cargo-doc
+  visiblename: cargo
+  version: 0.47.0
+  origversion: 0.47.0-3
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - gus@debian.org
+    - infinity0@debian.org
+    - lucab@debian.org
+    - vasudev@copyninja.info
+  categories:
+    - rust
+  vulnerable: true
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rust-cargo
+  binnames:
+    - librust-cargo-dev
+  visiblename: rust-cargo
+  version: 0.100.0
+  origversion: 0.100.0-3
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - debian@fabian.gruenbichler.email
     - infinity0@debian.org
   categories:
     - misc
@@ -656,23 +591,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_40
-  subrepo: updates
-  srcname: rust-cargo
-  binnames:
-    - rust-cargo-devel
-    - rust-cargo+default-devel
-    - rust-cargo+openssl-devel
-  visiblename: rust-cargo
-  version: 0.86.0
-  origversion: 0.86.0-1.fc40
-  status: outdated
-  summary: Package manager for Rust
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_40
   subrepo: release
   srcname: rust-cargo
   binnames:
@@ -689,17 +607,17 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_41
-  subrepo: release
+- repo: fedora_40
+  subrepo: updates
   srcname: rust-cargo
   binnames:
     - rust-cargo-devel
     - rust-cargo+default-devel
     - rust-cargo+openssl-devel
   visiblename: rust-cargo
-  version: 0.79.0
-  origversion: 0.79.0-5.fc41
-  status: legacy
+  version: 0.86.0
+  origversion: 0.86.0-1.fc40
+  status: outdated
   summary: Package manager for Rust
   licenses:
     - MIT OR Apache-2.0
@@ -717,6 +635,23 @@
   version: 0.89.0
   origversion: 0.89.0-1.fc41
   status: outdated
+  summary: Package manager for Rust
+  licenses:
+    - MIT OR Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
+  subrepo: release
+  srcname: rust-cargo
+  binnames:
+    - rust-cargo-devel
+    - rust-cargo+default-devel
+    - rust-cargo+openssl-devel
+  visiblename: rust-cargo
+  version: 0.79.0
+  origversion: 0.79.0-5.fc41
+  status: legacy
   summary: Package manager for Rust
   licenses:
     - MIT OR Apache-2.0
@@ -760,23 +695,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_43
-  subrepo: release
-  srcname: rust-cargo
-  binnames:
-    - rust-cargo-devel
-    - rust-cargo+default-devel
-    - rust-cargo+openssl-devel
-  visiblename: rust-cargo
-  version: 0.89.0
-  origversion: 0.89.0-1.fc43
-  status: legacy
-  summary: Package manager for Rust
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_43
   subrepo: updates
   srcname: rust-cargo
   binnames:
@@ -795,20 +713,36 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
+- repo: fedora_43
+  subrepo: release
   srcname: rust-cargo
   binnames:
-    - librust-cargo-dev
+    - rust-cargo-devel
+    - rust-cargo+default-devel
+    - rust-cargo+openssl-devel
   visiblename: rust-cargo
-  version: 0.86.0
-  origversion: 0.86.0-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - infinity0@debian.org
+  version: 0.89.0
+  origversion: 0.89.0-1.fc43
+  status: legacy
+  summary: Package manager for Rust
+  licenses:
+    - MIT OR Apache-2.0
   categories:
-    - universe/misc
+    - Unspecified
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: cargo
+  visiblename: cargo
+  version: 1.91.1
+  origversion: null
+  status: incorrect
+  summary: Downloads your Rust project's dependencies and builds your project
+  maintainers:
+    - joerg@thalheim.io
+    - nixos@winter.cafe
+  licenses:
+    - MIT
+    - Apache-2.0
   vulnerable: true
 - repo: fedora_44
   subrepo: release
@@ -866,22 +800,6 @@
     - MIT OR Apache-2.0
   categories:
     - Unspecified
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: rust-cargo
-  binnames:
-    - librust-cargo+openssl-dev
-    - librust-cargo-dev
-  visiblename: rust-cargo
-  version: 0.43.1
-  origversion: 0.43.1-4
-  status: legacy
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - infinity0@debian.org
-  categories:
-    - rust
   vulnerable: true
 - repo: fedora_45
   subrepo: updates
@@ -1172,6 +1090,21 @@
     - misc
   vulnerable: true
 - repo: parrot
+  subrepo: parrot/main
+  srcname: rust-cargo
+  binnames:
+    - librust-cargo-dev
+  visiblename: rust-cargo
+  version: 0.86.0
+  origversion: 0.86.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - infinity0@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
   subrepo: parrot-updates/main
   srcname: rust-cargo
   binnames:
@@ -1204,6 +1137,22 @@
     - vasudev@copyninja.info
   categories:
     - devel
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: rust-cargo
+  binnames:
+    - librust-cargo+openssl-dev
+    - librust-cargo-dev
+  visiblename: rust-cargo
+  version: 0.43.1
+  origversion: 0.43.1-4
+  status: legacy
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - infinity0@debian.org
+  categories:
+    - rust
   vulnerable: true
 - repo: pureos_landing
   subrepo: landing/main
@@ -1238,6 +1187,42 @@
     - vasudev@copyninja.info
   categories:
     - rust
+  vulnerable: true
+- repo: raspbian_testing
+  subrepo: main
+  srcname: cargo
+  binnames:
+    - cargo
+    - cargo-doc
+  visiblename: cargo
+  version: 0.70.1
+  origversion: 0.70.1+ds1-2
+  status: legacy
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - debian@fabian.gruenbichler.email
+    - gus@debian.org
+    - infinity0@debian.org
+    - lucab@debian.org
+    - vasudev@copyninja.info
+  categories:
+    - rust
+  vulnerable: true
+- repo: raspbian_testing
+  subrepo: main
+  srcname: rust-cargo
+  binnames:
+    - librust-cargo-dev
+  visiblename: rust-cargo
+  version: 0.100.0
+  origversion: 0.100.0-1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - debian@fabian.gruenbichler.email
+    - infinity0@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: t2
   srcname: cargo
@@ -1347,6 +1332,25 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: cargo
+  binnames:
+    - cargo
+    - cargo-doc
+  visiblename: cargo
+  version: 0.42.0
+  origversion: 0.42.0-0ubuntu1
+  status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - gus@debian.org
+    - infinity0@debian.org
+    - lucab@debian.org
+    - vasudev@copyninja.info
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_20_04
   subrepo: focal-updates/universe
   srcname: cargo
   binnames:
@@ -1365,22 +1369,19 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: cargo
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: rust-cargo
   binnames:
-    - cargo
-    - cargo-doc
-  visiblename: cargo
-  version: 0.42.0
-  origversion: 0.42.0-0ubuntu1
+    - librust-cargo-dev
+    - librust-cargo+openssl-dev
+  visiblename: rust-cargo
+  version: 0.57.0
+  origversion: 0.57.0-1
   status: legacy
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - gus@debian.org
+    - pkg-rust-maintainers@alioth-lists.debian.net
     - infinity0@debian.org
-    - lucab@debian.org
-    - vasudev@copyninja.info
   categories:
     - universe/misc
   vulnerable: true
@@ -1422,22 +1423,6 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: rust-cargo
-  binnames:
-    - librust-cargo-dev
-    - librust-cargo+openssl-dev
-  visiblename: rust-cargo
-  version: 0.57.0
-  origversion: 0.57.0-1
-  status: legacy
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - infinity0@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
 - repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: rust-cargo
@@ -1446,6 +1431,21 @@
   visiblename: rust-cargo
   version: 0.70.1
   origversion: 0.70.1-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - infinity0@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: rust-cargo
+  binnames:
+    - librust-cargo-dev
+  visiblename: rust-cargo
+  version: 0.86.0
+  origversion: 0.86.0-2
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
