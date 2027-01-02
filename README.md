@@ -42,22 +42,37 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,022 · **Forks**: 3,290 · **Open issues**: 8,469 · **Contributors**: 1,218
+- **Stars**: 16,024 · **Forks**: 3,291 · **Open issues**: 8,470 · **Contributors**: 1,218
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 7756 · **Open PRs**: 109 · **Closed issues**: 6809 · **Open issues**: 1660 · **Commits**: 24354
+- **Releases**: 0 · **Merged PRs**: 7757 · **Open PRs**: 107 · **Closed issues**: 6809 · **Open issues**: 1661 · **Commits**: 24356
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 67 | 25 | 21 | 41 | 259 |
-| last60d | 2026-11-02 | 0 | 166 | 34 | 40 | 70 | 703 |
-| 90d | 2026-10-03 | 0 | 231 | 41 | 55 | 98 | 932 |
-| last180d | 2026-07-05 | 0 | 434 | 56 | 111 | 157 | 1621 |
-| 360d | 2026-01-06 | 0 | 808 | 86 | 221 | 265 | 2794 |
-| last720d | 2025-01-11 | 0 | 1467 | 104 | 550 | 490 | 4967 |
+| 30d | 2026-12-03 | 0 | 67 | 26 | 21 | 42 | 261 |
+| last60d | 2026-11-03 | 0 | 167 | 35 | 40 | 69 | 705 |
+| 90d | 2026-10-04 | 0 | 231 | 42 | 55 | 99 | 934 |
+| last180d | 2026-07-06 | 0 | 434 | 56 | 109 | 157 | 1623 |
+| 360d | 2026-01-07 | 0 | 808 | 84 | 220 | 265 | 2796 |
+| last720d | 2025-01-12 | 0 | 1467 | 102 | 549 | 491 | 4968 |
+
+## Distribution status
+
+Reported by **95** distros on [repology.org](https://repology.org/project/cargo). **3** are ✅ on the latest upstream release, **59** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.100.0` | ⚠️ outdated |
+| Debian 14 | `0.100.0` | ⚠️ outdated |
+| Debian 13 | `0.86.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.91.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.70.1` | ⚠️ outdated |
+| Fedora rawhide | `0.101.0` | ⚠️ outdated |
+| Nix unstable | `1.100.1` | incorrect |
+| Void | `1.99.0` | incorrect |
 
 ## Improve this data
 
@@ -68,4 +83,4 @@ Install metadata for cargo lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:14Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:23:43Z._
